@@ -1,6 +1,6 @@
 {
-  "name": "pi-autofill-model-metadata",
-  "version": "0.2.4",
+  "name": "@evative7/pi-autofill-model-metadata",
+  "version": "0.2.5-fork.1",
   "description": "Pi extension: auto-fill model metadata from models.dev for custom providers",
   "keywords": [
     "pi-package",
@@ -28,12 +28,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/peach0x33a/pi-extensions.git",
+    "url": "git+https://github.com/EvATive7/pi-extensions.git",
     "directory": "packages/autofill-model-metadata"
   },
-  "homepage": "https://github.com/peach0x33a/pi-extensions/tree/main/packages/autofill-model-metadata#readme",
+  "homepage": "https://github.com/EvATive7/pi-extensions/tree/release/evative7/packages/autofill-model-metadata#readme",
   "bugs": {
-    "url": "https://github.com/peach0x33a/pi-extensions/issues"
+    "url": "https://github.com/EvATive7/pi-extensions/issues"
   },
   "publishConfig": {
     "access": "public"
